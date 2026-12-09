@@ -11,7 +11,7 @@ const filters = [...document.querySelectorAll('[data-filter]')];
 const detail = document.querySelector('#detail');
 const detailPhoto = document.querySelector('#detail-photo');
 const position = document.querySelector('#position');
-const featured = homes.find(home => home.code === '162193');
+const featured = homes.find(home => home.code === '359179');
 let activeCondo = 0;
 let selectedHome;
 let photoIndex = 0;
@@ -84,7 +84,9 @@ function openDetail(home, button) {
   document.querySelector('#detail-condo').textContent = 'Alphaville ' + home.condo + ' · Granja Marileusa';
   document.querySelector('#detail-title').textContent = home.title;
   document.querySelector('#detail-price').textContent = money.format(home.price);
-  document.querySelector('#detail-description').textContent = home.description;
+  document.querySelector('#detail-description').textContent = home.rent
+    ? home.description + ' Também anunciada para locação por ' + money.format(home.rent) + ' por mês.'
+    : home.description;
   document.querySelector('#detail-facts').replaceChildren(...houseFacts(home, true));
   const message = 'Olá! Gostaria de informações sobre o imóvel ' + home.code + ' no Alphaville ' + home.condo + ', em Uberlândia.';
   document.querySelector('#detail-contact').href = 'https://wa.me/5534998609660?text=' + encodeURIComponent(message);

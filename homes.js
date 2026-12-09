@@ -3,6 +3,7 @@ const homes = [
     "code": "141177",
     "condo": 1,
     "price": 2800000,
+    "rent": 13000,
     "area": "231,49",
     "lot": "468,77",
     "suites": 4,

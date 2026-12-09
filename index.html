@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e29">
+  <meta name="description" content="Compare 11 casas à venda no Alphaville 1 e 2, na Granja Marileusa, em Uberlândia. Veja fotos, valores, metragens e fale com Bruno Scapelli.">
+  <title>Casas no Alphaville | Bruno Scapelli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="homes.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#imoveis">Ir para os imóveis</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="Bruno Scapelli, início">
+        <span class="mark" aria-hidden="true">BS</span>
+        <span>Bruno Scapelli<small>My Broker Imobiliária</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a class="nav-homes" href="#imoveis">Imóveis</a>
+        <a class="nav-contact" href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <img class="hero-photo" id="hero-photo" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Granja Marileusa · Uberlândia, MG</p>
+        <h1 id="titulo">Casas no<br><em>Alphaville</em></h1>
+        <p class="intro">Conheça 11 casas à venda no Alphaville 1 e 2. Compare as plantas, as áreas de lazer privativas e os valores antes de marcar sua visita.</p>
+        <a class="button light" href="#imoveis">Explorar imóveis</a>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="Resumo da seleção">
+      <div class="wrap summary-grid">
+        <div><strong>11 casas</strong><span>Nos dois condomínios</span></div>
+        <div><strong>3 a 4 suítes</strong><span>Casas térreas e sobrados</span></div>
+        <div><strong>A partir de R$ 2,7 mi</strong><span>Valor de venda anunciado</span></div>
+      </div>
+    </section>
+
+    <section class="catalog wrap" id="imoveis" aria-labelledby="selecao">
+      <div class="section-heading">
+        <p class="eyebrow">Alphaville 1 e 2</p>
+        <h2 id="selecao">Encontre sua casa</h2>
+      </div>
+      <div class="controls">
+        <div class="filters" role="group" aria-label="Filtrar por condomínio">
+          <button type="button" data-filter="0" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="1" aria-pressed="false">Alphaville 1</button>
+          <button type="button" data-filter="2" aria-pressed="false">Alphaville 2</button>
+        </div>
+        <label class="sort">Ordenar por
+          <select id="sort">
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+            <option value="area-desc">Maior área</option>
+          </select>
+        </label>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+      <noscript><p>Ative o JavaScript para navegar pelas fichas e pelas fotos.</p></noscript>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow">Bruno Scapelli · My Broker</p><h2 id="contato-titulo">Quer conhecer uma casa?</h2><p>Escolha o imóvel e consulte disponibilidade, condições e horários de visita.</p></div>
+        <div class="contact-actions">
+          <a class="button light" href="https://wa.me/5534998609660?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20as%20casas%20no%20Alphaville%20em%20Uberl%C3%A2ndia." target="_blank" rel="noopener noreferrer">WhatsApp da My Broker</a>
+          <a class="email" href="mailto:brunoscapelli@gmail.com">Enviar e-mail ao Bruno</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Bruno Scapelli · My Broker Imobiliária</span>
+    <span>Valores anunciados consultados em 09/12/2026. Preço e disponibilidade sujeitos à confirmação.</span>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="detail-inner">
+      <button class="close" type="button" aria-label="Fechar ficha" autofocus>×</button>
+      <div class="gallery">
+        <img id="detail-photo" alt="">
+        <div class="gallery-bar">
+          <button id="prev" type="button">Anterior</button>
+          <span id="position" aria-live="polite"></span>
+          <button id="next" type="button">Próxima</button>
+        </div>
+      </div>
+      <div class="detail-copy">
+        <p class="eyebrow" id="detail-condo"></p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-price" class="price"></p>
+        <p id="detail-description"></p>
+        <ul id="detail-facts" class="facts"></ul>
+        <div class="detail-actions">
+          <a id="detail-contact" class="button dark" target="_blank" rel="noopener noreferrer">Consultar este imóvel</a>
+          <a id="detail-origin" class="source" target="_blank" rel="noopener noreferrer">Ver apresentação original</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
